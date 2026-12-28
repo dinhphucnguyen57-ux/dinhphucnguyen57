@@ -28,6 +28,7 @@
             align-items: center;
             min-height: 100vh;
             margin: 0;
+            padding: 20px 0;
             transition: 0.3s;
         }
         .container {
@@ -59,7 +60,7 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 8px;
-            margin-bottom: 25px;
+            margin-bottom: 20px;
         }
         .tag {
             background: rgba(56, 189, 248, 0.15);
@@ -68,6 +69,11 @@
             border-radius: 20px;
             font-size: 13px;
             font-weight: bold;
+        }
+        .music-box {
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden;
         }
         .btn {
             display: inline-block;
@@ -93,6 +99,18 @@
             <span class="tag">Giải toán</span>
             <span class="tag">Rubik Speedcubing</span>
             <span class="tag">Khám phá công nghệ</span>
+        </div>
+
+        <!-- Khung phát nhạc SoundCloud -->
+        <div class="music-box">
+            <iframe 
+                width="100%" 
+                height="166" 
+                scrolling="no" 
+                frameborder="no" 
+                allow="autoplay" 
+                src="https://soundcloud.com">
+            </iframe>
         </div>
 
         <a href="https://github.com" class="btn" target="_blank">Ghé thăm GitHub của mình</a>
