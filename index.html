@@ -70,10 +70,23 @@
             font-size: 13px;
             font-weight: bold;
         }
-        .music-box {
-            margin: 20px 0;
+        .music-player {
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            padding: 15px;
             border-radius: 12px;
-            overflow: hidden;
+            margin: 20px 0;
+        }
+        .song-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 0 10px;
+            color: var(--text);
+        }
+        audio {
+            width: 100%;
+            height: 36px;
+            outline: none;
         }
         .btn {
             display: inline-block;
@@ -101,15 +114,15 @@
             <span class="tag">Khám phá công nghệ</span>
         </div>
 
-        <!-- Khung phát nhạc SoundCloud -->
-        <!-- Thẻ nghe nhạc SoundCloud -->
-        <div class="music-box" style="background: rgba(56, 189, 248, 0.1); padding: 15px; border-radius: 12px; border: 1px solid rgba(56, 189, 248, 0.3);">
-            <p style="margin: 0 0 10px; font-size: 14px; font-weight: bold;">🎵 Nhạc yêu thích của mình</p>
-            <p style="margin: 0 0 12px; font-size: 13px; color: var(--subtext);">Forget - pogo (Best part + Slowed)</p>
-            <a href="https://soundcloud.com" target="_blank" style="display: inline-block; padding: 8px 16px; background: #ff5500; color: white; text-decoration: none; border-radius: 6px; font-size: 13px; font-weight: bold;">
-                ▶ Nghe trên SoundCloud
-            </a>
+        <!-- Trình phát nhạc trực tiếp từ file MP3 -->
+        <div class="music-player">
+            <p class="song-title">🎵 Forget - pogo (Best part + Slowed)</p>
+            <audio controls loop>
+                <source src="nhac.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ phát âm thanh.
+            </audio>
         </div>
+
         <a href="https://github.com" class="btn" target="_blank">Ghé thăm GitHub của mình</a>
     </div>
 </body>
